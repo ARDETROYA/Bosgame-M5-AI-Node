@@ -5,6 +5,8 @@
 Guía para montar tu propio **nodo de inferencia local** (LLM + voz) sobre un **Bosgame M5** con **AMD Ryzen AI Max+ 395** y **128 GB de memoria unificada**, sirviéndolo a otros equipos de tu red con una única dirección HTTP y tokens.
 
 > Stack probado (diciembre 2026): Ubuntu Server 24.04.5 + kernel HWE 7.0 · Lemonade Server (motor `gufo`, backend ROCm) · speaches (TTS/STT) · Caddy como puerta LAN con autenticación.
+>
+> **Instantánea de diciembre de 2026.** Las cifras de rendimiento son medidas en este equipo concreto con ese stack; versiones de drivers, ROCm y Lemonade evolucionan — comprueba la matriz de compatibilidad antes de replicar los pins.
 
 ## Qué obtienes
 

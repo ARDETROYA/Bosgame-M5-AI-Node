@@ -5,6 +5,8 @@
 Guide to building your own **local inference node** (LLM + voice) on a **Bosgame M5** with an **AMD Ryzen AI Max+ 395** and **128 GB of unified memory**, served to other machines on your network through a single HTTP endpoint with tokens.
 
 > Tested stack (December 2026): Ubuntu Server 24.04.5 + HWE kernel 7.0 · Lemonade Server (`gufo` recipe, ROCm backend) · speaches (TTS/STT) · Caddy as the LAN gateway with authentication.
+>
+> **Snapshot of December 2026.** Performance figures were measured on this specific machine with this stack; drivers, ROCm and Lemonade versions move fast — check the compatibility matrix before replicating the pins.
 
 ## What you get
 
