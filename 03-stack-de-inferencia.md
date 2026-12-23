@@ -1,5 +1,7 @@
 # 03 · Stack de inferencia
 
+> 🌐 [English version](en/03-inference-stack.md)
+
 Arquitectura de servicios (todo en el nodo):
 
 | Servicio | Escucha | Función |

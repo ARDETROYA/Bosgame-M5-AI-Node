@@ -1,5 +1,7 @@
 # 06 · Operación y mantenimiento
 
+> 🌐 [English version](en/06-operations-and-maintenance.md)
+
 ## Térmica (crítico en este chasis)
 
 El Bosgame M5 **no tiene control de ventiladores por hwmon/PWM**: se controla escribiendo en los registros del EC vía `ec_sys`. Sin esto, las cargas largas superan 95 °C y el equipo se degrada (un ventilador se dispara al 100 % sin enfriar más).

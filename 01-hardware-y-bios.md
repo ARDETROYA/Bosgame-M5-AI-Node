@@ -1,5 +1,7 @@
 # 01 · Hardware y BIOS
 
+> 🌐 [English version](en/01-hardware-and-bios.md)
+
 ## Hardware objetivo
 
 | Componente | Valor |

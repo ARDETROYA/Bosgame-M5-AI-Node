@@ -1,5 +1,7 @@
 # Nodo IA · Bosgame M5
 
+> 🌐 Read this in English: [English](en/README.md)
+
 Guía para montar tu propio **nodo de inferencia local** (LLM + voz) sobre un **Bosgame M5** con **AMD Ryzen AI Max+ 395** y **128 GB de memoria unificada**, sirviéndolo a otros equipos de tu red con una única dirección HTTP y tokens.
 
 > Stack probado (diciembre 2026): Ubuntu Server 24.04.5 + kernel HWE 7.0 · Lemonade Server (motor `gufo`, backend ROCm) · speaches (TTS/STT) · Caddy como puerta LAN con autenticación.

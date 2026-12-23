@@ -1,5 +1,7 @@
 # 04 · Red y seguridad
 
+> 🌐 [English version](en/04-network-and-security.md)
+
 Principio: **el nodo es un appliance de LAN**. Nada de puertos al internet, APIs locales sin autenticación, ni servicios de administración expuestos.
 
 ## Superficie de red

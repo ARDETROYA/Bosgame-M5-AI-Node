@@ -1,5 +1,7 @@
 # 02 · Instalación de Ubuntu
 
+> 🌐 [English version](en/02-installing-ubuntu.md)
+
 Objetivo: Ubuntu Server headless con el **kernel HWE 7.0** (el de la serie 24.04.x; el ISO trae el GA 6.8, que no ve todo el pool GTT) y los parámetros de GRUB que dan a la GPU un **pool GTT de 120 GiB**.
 
 ## Piezas

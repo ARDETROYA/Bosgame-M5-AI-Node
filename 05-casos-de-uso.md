@@ -1,5 +1,7 @@
 # 05 · Casos de uso prácticos
 
+> 🌐 [English version](en/05-use-cases.md)
+
 Todo se consume desde cualquier equipo de la red con la API OpenAI del nodo. Sustituye `<IP_NODO>` por la IP de tu nodo y exporta el token que toque en tu shell:
 
 ```bash
